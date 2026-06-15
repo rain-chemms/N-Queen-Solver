@@ -1,0 +1,11 @@
+# N-Queens Solver UI Dependencies
+
+# Pygame: 用于绘制和渲染国际象棋棋盘及皇后动画
+pygame>=2.5.0
+
+# 注意：Tkinter 是 Python 的标准内置库，无需通过 pip 安装。
+# 如果你在运行代码时遇到 "ModuleNotFoundError: No module named 'tkinter'"，
+# 请根据你的操作系统手动安装:
+# - Ubuntu/Debian: sudo apt-get install python3-tk
+# - Fedora/RHEL: sudo dnf install python3-tkinter
+# - macOS: brew install python-tk
