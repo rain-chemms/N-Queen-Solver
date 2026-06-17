@@ -6,12 +6,12 @@ import NQGenerator as NQG
 
 # ================= Tkinter 控制面板模块 =================
 class ControlPanel:
-    def __init__(self, chess_board,max_n = 12):#棋盘默认最大为12,可修改,高于12时性能会严重下降
+    def __init__(self, chess_board,max_n = 18):#棋盘默认最大为12,可修改,高于12时性能会严重下降
         self.chess_board = chess_board
         self.solutions = []
         self.current_n = 4
         #设置最大N值
-        self.max_n = 12
+        self.max_n = max_n
         #是否启用树剪枝模式
         
         # 创建主窗口
